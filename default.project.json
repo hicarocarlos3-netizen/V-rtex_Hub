@@ -1,0 +1,39 @@
+{
+  "name": "Vortex-Hub",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "VortexHub": {
+        "$className": "Folder",
+        "Config": {
+          "$path": "config/Config.lua"
+        },
+        "Themes": {
+          "$path": "config/Themes.lua"
+        },
+        "GameBridge": {
+          "$path": "core/GameBridge.lua"
+        },
+        "main": {
+          "$path": "main.lua"
+        }
+      }
+    },
+    "ServerScriptService": {
+      "VortexHubServer": {
+        "$path": "core/Main.server.lua",
+        "Modules": {
+          "$className": "Folder",
+          "$path": "modules"
+        }
+      }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "VortexHubClient": {
+          "$path": "interface/VortexHubClient.client.lua"
+        }
+      }
+    }
+  }
+}
